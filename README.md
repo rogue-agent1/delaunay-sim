@@ -1,0 +1,1 @@
+# delaunay-sim\n\nSingle-file Python CLI. Zero dependencies.\n\n## Usage\n\n```bash\npython3 delaunay_sim.py\npython3 delaunay_sim.py test\n```\n
